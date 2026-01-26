@@ -1,0 +1,24 @@
+{
+    "2026-02-23": [
+        {
+            "name": "정성수",
+            "drug": "아빌리파이 메인테나",
+            "dosage": "400mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-26",
+            "next_date": "2026-02-23",
+            "memo": "다음 번 용량 300mg으로 감량",
+            "type": "due"
+        },
+        {
+            "name": "정성수",
+            "drug": "LAB",
+            "dosage": "TDM",
+            "interval": 28,
+            "prescribed_date": "2026-01-26",
+            "next_date": "2026-02-23",
+            "memo": "",
+            "type": "due"
+        }
+    ]
+}
