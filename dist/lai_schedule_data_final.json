@@ -1,0 +1,1372 @@
+{
+    "2025-12-17": [
+        {
+            "name": "박성훈",
+            "drug": "인베가 트린자",
+            "dosage": "410mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-17",
+            "next_date": "2026-03-11",
+            "type": "injection"
+        },
+        {
+            "name": "김현숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-17",
+            "next_date": "2026-03-11",
+            "type": "injection"
+        },
+        {
+            "name": "신우용",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-17",
+            "next_date": "2026-01-14",
+            "type": "injection"
+        },
+        {
+            "name": "김선영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-17",
+            "next_date": "2026-01-14",
+            "type": "injection"
+        }
+    ],
+    "2026-03-11": [
+        {
+            "name": "박성훈",
+            "drug": "인베가 트린자",
+            "dosage": "410mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-17",
+            "next_date": "2026-03-11",
+            "type": "due"
+        },
+        {
+            "name": "김현숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-17",
+            "next_date": "2026-03-11",
+            "type": "due"
+        }
+    ],
+    "2026-01-14": [
+        {
+            "name": "신우용",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-17",
+            "next_date": "2026-01-14",
+            "type": "due"
+        },
+        {
+            "name": "허두제",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-14",
+            "next_date": "2026-02-11",
+            "type": "injection"
+        },
+        {
+            "name": "신우용",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-14",
+            "next_date": "2026-02-11",
+            "type": "injection"
+        },
+        {
+            "name": "김선영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-14",
+            "next_date": "2026-02-11",
+            "type": "injection"
+        }
+    ],
+    "2025-12-12": [
+        {
+            "name": "황효선",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 21,
+            "prescribed_date": "2025-12-12",
+            "next_date": "2026-01-02",
+            "type": "injection"
+        }
+    ],
+    "2026-01-02": [
+        {
+            "name": "황효선",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-02",
+            "next_date": "2026-01-30",
+            "type": "injection"
+        },
+        {
+            "name": "천나은",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 7,
+            "prescribed_date": "2026-01-02",
+            "next_date": "2026-01-09",
+            "type": "injection"
+        }
+    ],
+    "2025-12-03": [
+        {
+            "name": "최영남",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-03",
+            "next_date": "2025-12-31",
+            "type": "injection"
+        },
+        {
+            "name": "한정순",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-03",
+            "next_date": "2025-12-31",
+            "type": "injection"
+        }
+    ],
+    "2025-12-31": [
+        {
+            "name": "최영남",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-31",
+            "next_date": "2026-01-28",
+            "type": "injection"
+        },
+        {
+            "name": "한정순",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-31",
+            "next_date": "2026-01-28",
+            "type": "injection"
+        }
+    ],
+    "2025-12-10": [
+        {
+            "name": "김서영",
+            "drug": "아빌리파이 메인테나",
+            "dosage": "400mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-10",
+            "next_date": "2026-01-07",
+            "type": "injection"
+        },
+        {
+            "name": "이형석",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-10",
+            "next_date": "2026-01-07",
+            "type": "injection"
+        }
+    ],
+    "2026-01-07": [
+        {
+            "name": "백금자",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-07",
+            "next_date": "2026-02-04",
+            "type": "injection"
+        },
+        {
+            "name": "천누리",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "720mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-07",
+            "next_date": "2026-03-04",
+            "type": "injection"
+        }
+    ],
+    "2025-11-19": [
+        {
+            "name": "신우용",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-11-19",
+            "next_date": "2025-12-17",
+            "type": "injection"
+        }
+    ],
+    "2025-11-26": [
+        {
+            "name": "정연지",
+            "drug": "아빌리파이 메인테나",
+            "dosage": "400mg",
+            "interval": 28,
+            "prescribed_date": "2025-11-26",
+            "next_date": "2025-12-24",
+            "type": "injection"
+        }
+    ],
+    "2025-12-24": [
+        {
+            "name": "정연지",
+            "drug": "아빌리파이 메인테나",
+            "dosage": "400mg",
+            "interval": 28,
+            "prescribed_date": "2025-11-26",
+            "next_date": "2025-12-24",
+            "type": "due"
+        },
+        {
+            "name": "강율리",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-24",
+            "next_date": "2026-03-18",
+            "type": "injection"
+        },
+        {
+            "name": "백은주",
+            "drug": "인베가 서스티나",
+            "dosage": "117mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-24",
+            "next_date": "2026-01-21",
+            "type": "injection"
+        },
+        {
+            "name": "정정일",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-24",
+            "next_date": "2026-01-21",
+            "type": "injection"
+        }
+    ],
+    "2025-12-18": [
+        {
+            "name": "임나은",
+            "drug": "인베가 트린자",
+            "dosage": "410mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-03-12",
+            "type": "injection"
+        },
+        {
+            "name": "표경순",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-01-15",
+            "type": "injection"
+        },
+        {
+            "name": "왕준원",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-03-12",
+            "type": "injection"
+        },
+        {
+            "name": "차형석",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 51,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-02-07",
+            "type": "injection"
+        }
+    ],
+    "2026-03-12": [
+        {
+            "name": "임나은",
+            "drug": "인베가 트린자",
+            "dosage": "410mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-03-12",
+            "type": "due"
+        },
+        {
+            "name": "왕준원",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-03-12",
+            "type": "due"
+        }
+    ],
+    "2026-01-15": [
+        {
+            "name": "차형석",
+            "drug": "아빌리파이 메인테나",
+            "dosage": "400mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-01-15",
+            "type": "due"
+        },
+        {
+            "name": "표경순",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-01-15",
+            "type": "due"
+        },
+        {
+            "name": "조현규",
+            "drug": "인베가 서스티나",
+            "dosage": "156mg",
+            "interval": 27,
+            "prescribed_date": "2026-01-15",
+            "next_date": "2026-02-11",
+            "type": "injection"
+        },
+        {
+            "name": "류나영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-15",
+            "next_date": "2026-02-12",
+            "type": "injection"
+        },
+        {
+            "name": "정성희",
+            "drug": "인베가 서스티나",
+            "dosage": "156mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-15",
+            "next_date": "2026-02-12",
+            "type": "injection"
+        }
+    ],
+    "2026-02-12": [
+        {
+            "name": "차형석",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 56,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-02-12",
+            "type": "due"
+        },
+        {
+            "name": "류나영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-15",
+            "next_date": "2026-02-12",
+            "type": "due"
+        },
+        {
+            "name": "정성희",
+            "drug": "인베가 서스티나",
+            "dosage": "156mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-15",
+            "next_date": "2026-02-12",
+            "type": "due"
+        }
+    ],
+    "2026-02-25": [
+        {
+            "name": "한정순",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-28",
+            "next_date": "2026-02-25",
+            "type": "due"
+        }
+    ],
+    "2025-12-20": [
+        {
+            "name": "정지혜",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "720mg",
+            "interval": 56,
+            "prescribed_date": "2025-12-20",
+            "next_date": "2026-02-14",
+            "type": "injection"
+        }
+    ],
+    "2026-02-14": [
+        {
+            "name": "정지혜",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "720mg",
+            "interval": 56,
+            "prescribed_date": "2025-12-20",
+            "next_date": "2026-02-14",
+            "type": "due"
+        }
+    ],
+    "2025-11-24": [
+        {
+            "name": "도원재",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-11-24",
+            "next_date": "2026-02-16",
+            "type": "injection"
+        }
+    ],
+    "2026-02-16": [
+        {
+            "name": "도원재",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-11-24",
+            "next_date": "2026-02-16",
+            "type": "due"
+        },
+        {
+            "name": "변정빈",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 56,
+            "prescribed_date": "2025-12-22",
+            "next_date": "2026-02-16",
+            "type": "due"
+        }
+    ],
+    "2025-12-22": [
+        {
+            "name": "변정빈",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 59,
+            "prescribed_date": "2025-12-22",
+            "next_date": "2026-02-19",
+            "type": "injection"
+        },
+        {
+            "name": "김향숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-22",
+            "next_date": "2026-03-16",
+            "type": "injection"
+        },
+        {
+            "name": "류나영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-22",
+            "next_date": "2026-01-19",
+            "type": "injection"
+        }
+    ],
+    "2026-02-19": [
+        {
+            "name": "변정빈",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 59,
+            "prescribed_date": "2025-12-22",
+            "next_date": "2026-02-19",
+            "type": "due"
+        },
+        {
+            "name": "신승엽",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-11-27",
+            "next_date": "2026-02-19",
+            "type": "due"
+        }
+    ],
+    "2026-03-16": [
+        {
+            "name": "김향숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-22",
+            "next_date": "2026-03-16",
+            "type": "due"
+        },
+        {
+            "name": "박혜진",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "720mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-19",
+            "next_date": "2026-03-16",
+            "type": "due"
+        }
+    ],
+    "2026-01-19": [
+        {
+            "name": "김순희",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 27,
+            "prescribed_date": "2025-12-23",
+            "next_date": "2026-01-19",
+            "type": "due"
+        },
+        {
+            "name": "박혜진",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "720mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-19",
+            "next_date": "2026-03-16",
+            "type": "injection"
+        },
+        {
+            "name": "김서아",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-19",
+            "next_date": "2026-04-13",
+            "type": "injection"
+        },
+        {
+            "name": "김순희",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-19",
+            "next_date": "2026-04-13",
+            "type": "injection"
+        }
+    ],
+    "2026-03-18": [
+        {
+            "name": "강율리",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-24",
+            "next_date": "2026-03-18",
+            "type": "due"
+        },
+        {
+            "name": "조귀영",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-21",
+            "next_date": "2026-03-18",
+            "type": "due"
+        }
+    ],
+    "2025-12-23": [
+        {
+            "name": "김순희",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 27,
+            "prescribed_date": "2025-12-23",
+            "next_date": "2026-01-19",
+            "type": "injection"
+        }
+    ],
+    "2026-01-21": [
+        {
+            "name": "백은주",
+            "drug": "인베가 서스티나",
+            "dosage": "117mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-24",
+            "next_date": "2026-01-21",
+            "type": "due"
+        },
+        {
+            "name": "정정일",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2025-12-24",
+            "next_date": "2026-01-21",
+            "type": "due"
+        },
+        {
+            "name": "정연지",
+            "drug": "아빌리파이 메인테나",
+            "dosage": "400mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-21",
+            "next_date": "2026-02-18",
+            "type": "injection"
+        },
+        {
+            "name": "백은주",
+            "drug": "인베가 서스티나",
+            "dosage": "117mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-21",
+            "next_date": "2026-02-18",
+            "type": "injection"
+        },
+        {
+            "name": "정정일",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 23,
+            "prescribed_date": "2026-01-21",
+            "next_date": "2026-02-13",
+            "type": "injection"
+        },
+        {
+            "name": "조귀영",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-21",
+            "next_date": "2026-03-18",
+            "type": "injection"
+        }
+    ],
+    "2026-01-28": [
+        {
+            "name": "최영남",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-28",
+            "next_date": "2026-04-22",
+            "type": "injection"
+        },
+        {
+            "name": "한정순",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-28",
+            "next_date": "2026-02-25",
+            "type": "injection"
+        }
+    ],
+    "2025-12-01": [
+        {
+            "name": "윤석우",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-01",
+            "next_date": "2026-02-23",
+            "type": "injection"
+        }
+    ],
+    "2026-02-23": [
+        {
+            "name": "윤석우",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-12-01",
+            "next_date": "2026-02-23",
+            "type": "due"
+        },
+        {
+            "name": "김세미",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 83,
+            "prescribed_date": "2025-12-02",
+            "next_date": "2026-02-23",
+            "type": "due"
+        }
+    ],
+    "2025-12-02": [
+        {
+            "name": "김세미",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 81,
+            "prescribed_date": "2025-12-02",
+            "next_date": "2026-02-21",
+            "type": "injection"
+        },
+        {
+            "name": "김세미",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 83,
+            "prescribed_date": "2025-12-02",
+            "next_date": "2026-02-23",
+            "type": "injection"
+        }
+    ],
+    "2026-02-21": [
+        {
+            "name": "이종태",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-11-29",
+            "next_date": "2026-02-21",
+            "type": "due"
+        }
+    ],
+    "2026-01-09": [
+        {
+            "name": "천나은",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 7,
+            "prescribed_date": "2026-01-02",
+            "next_date": "2026-01-09",
+            "type": "due"
+        }
+    ],
+    "2026-02-07": [
+        {
+            "name": "김병욱",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-10",
+            "next_date": "2026-02-07",
+            "type": "due"
+        },
+        {
+            "name": "차형석",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 51,
+            "prescribed_date": "2025-12-18",
+            "next_date": "2026-02-07",
+            "type": "due"
+        },
+        {
+            "name": "정제환",
+            "drug": "인베가 트린자",
+            "dosage": "273mg",
+            "interval": 77,
+            "prescribed_date": "2025-11-22",
+            "next_date": "2026-02-07",
+            "type": "due"
+        }
+    ],
+    "2026-01-03": [
+        {
+            "name": "김병욱",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-01-31",
+            "type": "injection"
+        },
+        {
+            "name": "조수연",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-02-28",
+            "type": "injection"
+        },
+        {
+            "name": "조성규",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-01-31",
+            "type": "injection"
+        },
+        {
+            "name": "박민서",
+            "drug": "인베가 서스티나",
+            "dosage": "156mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-01-31",
+            "type": "injection"
+        }
+    ],
+    "2026-01-31": [
+        {
+            "name": "김병욱",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-01-31",
+            "type": "due"
+        },
+        {
+            "name": "조성규",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-01-31",
+            "type": "due"
+        },
+        {
+            "name": "박민서",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-01-31",
+            "type": "due"
+        },
+        {
+            "name": "박민서",
+            "drug": "인베가 서스티나",
+            "dosage": "156mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-01-31",
+            "type": "due"
+        }
+    ],
+    "2026-02-28": [
+        {
+            "name": "조수연",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-03",
+            "next_date": "2026-02-28",
+            "type": "due"
+        }
+    ],
+    "2026-02-04": [
+        {
+            "name": "백금자",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-07",
+            "next_date": "2026-02-04",
+            "type": "due"
+        }
+    ],
+    "2026-01-06": [
+        {
+            "name": "이형석",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-06",
+            "next_date": "2026-02-03",
+            "type": "injection"
+        }
+    ],
+    "2026-02-03": [
+        {
+            "name": "이형석",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-06",
+            "next_date": "2026-02-03",
+            "type": "due"
+        }
+    ],
+    "2026-03-04": [
+        {
+            "name": "천누리",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "720mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-07",
+            "next_date": "2026-03-04",
+            "type": "due"
+        }
+    ],
+    "2026-01-08": [
+        {
+            "name": "김혜선",
+            "drug": "인베가 서스티나",
+            "dosage": "78mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-08",
+            "next_date": "2026-02-05",
+            "type": "injection"
+        }
+    ],
+    "2026-02-05": [
+        {
+            "name": "김혜선",
+            "drug": "인베가 서스티나",
+            "dosage": "78mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-08",
+            "next_date": "2026-02-05",
+            "type": "due"
+        }
+    ],
+    "2025-11-29": [
+        {
+            "name": "이종태",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-11-29",
+            "next_date": "2026-02-21",
+            "type": "injection"
+        }
+    ],
+    "2026-03-10": [
+        {
+            "name": "정성수",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "960mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-13",
+            "next_date": "2026-03-10",
+            "type": "due"
+        }
+    ],
+    "2026-04-08": [
+        {
+            "name": "허두제",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-14",
+            "next_date": "2026-04-08",
+            "type": "due"
+        }
+    ],
+    "2026-02-11": [
+        {
+            "name": "허두제",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-14",
+            "next_date": "2026-02-11",
+            "type": "due"
+        },
+        {
+            "name": "신우용",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-14",
+            "next_date": "2026-02-11",
+            "type": "due"
+        },
+        {
+            "name": "김선영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-14",
+            "next_date": "2026-02-11",
+            "type": "due"
+        },
+        {
+            "name": "조현규",
+            "drug": "인베가 서스티나",
+            "dosage": "156mg",
+            "interval": 27,
+            "prescribed_date": "2026-01-15",
+            "next_date": "2026-02-11",
+            "type": "due"
+        }
+    ],
+    "2026-01-17": [
+        {
+            "name": "신민정",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "720mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-17",
+            "next_date": "2026-03-14",
+            "type": "injection"
+        }
+    ],
+    "2026-03-14": [
+        {
+            "name": "신민정",
+            "drug": "아빌리파이 아심투파이",
+            "dosage": "720mg",
+            "interval": 56,
+            "prescribed_date": "2026-01-17",
+            "next_date": "2026-03-14",
+            "type": "due"
+        }
+    ],
+    "2026-04-13": [
+        {
+            "name": "김서아",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-19",
+            "next_date": "2026-04-13",
+            "type": "due"
+        },
+        {
+            "name": "김순희",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-19",
+            "next_date": "2026-04-13",
+            "type": "due"
+        }
+    ],
+    "2026-02-18": [
+        {
+            "name": "정연지",
+            "drug": "아빌리파이 메인테나",
+            "dosage": "400mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-21",
+            "next_date": "2026-02-18",
+            "type": "due"
+        },
+        {
+            "name": "백은주",
+            "drug": "인베가 서스티나",
+            "dosage": "117mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-21",
+            "next_date": "2026-02-18",
+            "type": "due"
+        }
+    ],
+    "2026-01-23": [
+        {
+            "name": "황효선",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 21,
+            "prescribed_date": "2026-01-23",
+            "next_date": "2026-02-13",
+            "type": "injection"
+        },
+        {
+            "name": "임헌",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-23",
+            "next_date": "2026-02-20",
+            "type": "injection"
+        },
+        {
+            "name": "김성현",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-23",
+            "next_date": "2026-04-17",
+            "type": "injection"
+        }
+    ],
+    "2026-02-13": [
+        {
+            "name": "황효선",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 21,
+            "prescribed_date": "2026-01-23",
+            "next_date": "2026-02-13",
+            "type": "due"
+        },
+        {
+            "name": "정정일",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 23,
+            "prescribed_date": "2026-01-21",
+            "next_date": "2026-02-13",
+            "type": "due"
+        }
+    ],
+    "2026-01-05": [
+        {
+            "name": "김영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-05",
+            "next_date": "2026-02-02",
+            "type": "injection"
+        }
+    ],
+    "2026-02-02": [
+        {
+            "name": "김영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-05",
+            "next_date": "2026-02-02",
+            "type": "due"
+        }
+    ],
+    "2026-04-16": [
+        {
+            "name": "박건호",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-22",
+            "next_date": "2026-04-16",
+            "type": "due"
+        },
+        {
+            "name": "박건호",
+            "drug": "인베가 트린자",
+            "dosage": "410mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-22",
+            "next_date": "2026-04-16",
+            "type": "due"
+        }
+    ],
+    "2026-01-22": [
+        {
+            "name": "박건호",
+            "drug": "인베가 트린자",
+            "dosage": "410mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-22",
+            "next_date": "2026-04-16",
+            "type": "injection"
+        },
+        {
+            "name": "이다경",
+            "drug": "인베가 하피에라",
+            "dosage": "1092mg",
+            "interval": 168,
+            "prescribed_date": "2025-08-07",
+            "next_date": "2026-01-22",
+            "type": "due"
+        },
+        {
+            "name": "이다경",
+            "drug": "인베가 하피에라",
+            "dosage": "1092mg",
+            "interval": 168,
+            "prescribed_date": "2026-01-22",
+            "next_date": "2026-07-09",
+            "type": "injection"
+        }
+    ],
+    "2025-08-07": [
+        {
+            "name": "이다경",
+            "drug": "인베가 하피에라",
+            "dosage": "1092mg",
+            "interval": 168,
+            "prescribed_date": "2025-08-07",
+            "next_date": "2026-01-22",
+            "type": "injection"
+        }
+    ],
+    "2026-07-09": [
+        {
+            "name": "이다경",
+            "drug": "인베가 하피에라",
+            "dosage": "1092mg",
+            "interval": 168,
+            "prescribed_date": "2026-01-22",
+            "next_date": "2026-07-09",
+            "type": "due"
+        }
+    ],
+    "2025-11-22": [
+        {
+            "name": "정제환",
+            "drug": "인베가 트린자",
+            "dosage": "273mg",
+            "interval": 77,
+            "prescribed_date": "2025-11-22",
+            "next_date": "2026-02-07",
+            "type": "injection"
+        }
+    ],
+    "2025-12-11": [
+        {
+            "name": "유영숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-09-18",
+            "next_date": "2025-12-11",
+            "type": "due"
+        },
+        {
+            "name": "유영숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 77,
+            "prescribed_date": "2025-12-11",
+            "next_date": "2026-02-26",
+            "type": "injection"
+        }
+    ],
+    "2025-12-04": [
+        {
+            "name": "유영숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 77,
+            "prescribed_date": "2025-09-18",
+            "next_date": "2025-12-04",
+            "type": "due"
+        },
+        {
+            "name": "유영숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 77,
+            "prescribed_date": "2025-09-18",
+            "next_date": "2025-12-04",
+            "type": "due"
+        }
+    ],
+    "2025-09-18": [
+        {
+            "name": "유영숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 77,
+            "prescribed_date": "2025-09-18",
+            "next_date": "2025-12-04",
+            "type": "injection"
+        }
+    ],
+    "2026-02-26": [
+        {
+            "name": "유영숙",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 77,
+            "prescribed_date": "2025-12-11",
+            "next_date": "2026-02-26",
+            "type": "due"
+        }
+    ],
+    "2026-02-20": [
+        {
+            "name": "임헌",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-23",
+            "next_date": "2026-02-20",
+            "type": "due"
+        }
+    ],
+    "2026-04-17": [
+        {
+            "name": "김성현",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-23",
+            "next_date": "2026-04-17",
+            "type": "due"
+        }
+    ],
+    "2025-11-27": [
+        {
+            "name": "신승엽",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2025-11-27",
+            "next_date": "2026-02-19",
+            "type": "injection"
+        }
+    ],
+    "2026-01-24": [
+        {
+            "name": "박지훈",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-24",
+            "next_date": "2026-04-18",
+            "type": "injection"
+        }
+    ],
+    "2026-04-18": [
+        {
+            "name": "박지훈",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-24",
+            "next_date": "2026-04-18",
+            "type": "due"
+        }
+    ],
+    "2026-01-27": [
+        {
+            "name": "홍옥현",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-27",
+            "next_date": "2026-02-24",
+            "type": "injection"
+        }
+    ],
+    "2026-02-24": [
+        {
+            "name": "홍옥현",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-27",
+            "next_date": "2026-02-24",
+            "type": "due"
+        }
+    ],
+    "2026-04-22": [
+        {
+            "name": "최영남",
+            "drug": "인베가 트린자",
+            "dosage": "819mg",
+            "interval": 84,
+            "prescribed_date": "2026-01-28",
+            "next_date": "2026-04-22",
+            "type": "due"
+        }
+    ]
+}
