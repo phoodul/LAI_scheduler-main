@@ -744,11 +744,12 @@
         {
             "name": "천나은",
             "drug": "인베가 서스티나",
-            "dosage": "234mg",
-            "interval": 7,
-            "prescribed_date": "2026-01-02",
-            "next_date": "2026-01-09",
-            "type": "due"
+            "dosage": "156mg",
+            "interval": 26,
+            "prescribed_date": "2026-01-09",
+            "next_date": "2026-02-04",
+            "memo": "다음 번 234mg",
+            "type": "injection"
         }
     ],
     "2026-02-07": [
@@ -777,6 +778,16 @@
             "interval": 77,
             "prescribed_date": "2025-11-22",
             "next_date": "2026-02-07",
+            "type": "due"
+        },
+        {
+            "name": "김재현",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 7,
+            "prescribed_date": "2026-01-31",
+            "next_date": "2026-02-07",
+            "memo": "다음 주 156mg",
             "type": "due"
         }
     ],
@@ -840,20 +851,21 @@
         {
             "name": "박민서",
             "drug": "인베가 서스티나",
-            "dosage": "234mg",
+            "dosage": "156mg",
             "interval": 28,
             "prescribed_date": "2026-01-03",
             "next_date": "2026-01-31",
             "type": "due"
         },
         {
-            "name": "박민서",
+            "name": "김재현",
             "drug": "인베가 서스티나",
-            "dosage": "156mg",
-            "interval": 28,
-            "prescribed_date": "2026-01-03",
-            "next_date": "2026-01-31",
-            "type": "due"
+            "dosage": "234mg",
+            "interval": 7,
+            "prescribed_date": "2026-01-31",
+            "next_date": "2026-02-07",
+            "memo": "다음 주 156mg",
+            "type": "injection"
         }
     ],
     "2026-02-28": [
@@ -875,6 +887,16 @@
             "interval": 28,
             "prescribed_date": "2026-01-07",
             "next_date": "2026-02-04",
+            "type": "due"
+        },
+        {
+            "name": "천나은",
+            "drug": "인베가 서스티나",
+            "dosage": "156mg",
+            "interval": 26,
+            "prescribed_date": "2026-01-09",
+            "next_date": "2026-02-04",
+            "memo": "다음 번 234mg",
             "type": "due"
         }
     ],
@@ -1135,6 +1157,16 @@
             "prescribed_date": "2026-01-05",
             "next_date": "2026-02-02",
             "type": "due"
+        },
+        {
+            "name": "김영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-02-02",
+            "next_date": "2026-03-02",
+            "memo": "",
+            "type": "injection"
         }
     ],
     "2026-04-16": [
@@ -1366,6 +1398,18 @@
             "interval": 84,
             "prescribed_date": "2026-01-28",
             "next_date": "2026-04-22",
+            "type": "due"
+        }
+    ],
+    "2026-03-02": [
+        {
+            "name": "김영",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-02-02",
+            "next_date": "2026-03-02",
+            "memo": "",
             "type": "due"
         }
     ]
