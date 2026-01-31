@@ -840,15 +840,6 @@
             "type": "due"
         },
         {
-            "name": "조성규",
-            "drug": "인베가 서스티나",
-            "dosage": "234mg",
-            "interval": 28,
-            "prescribed_date": "2026-01-03",
-            "next_date": "2026-01-31",
-            "type": "due"
-        },
-        {
             "name": "박민서",
             "drug": "인베가 서스티나",
             "dosage": "156mg",
@@ -866,6 +857,16 @@
             "next_date": "2026-02-07",
             "memo": "다음 주 156mg",
             "type": "injection"
+        },
+        {
+            "name": "조성규",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-31",
+            "next_date": "2026-02-28",
+            "memo": "",
+            "type": "injection"
         }
     ],
     "2026-02-28": [
@@ -876,6 +877,16 @@
             "interval": 56,
             "prescribed_date": "2026-01-03",
             "next_date": "2026-02-28",
+            "type": "due"
+        },
+        {
+            "name": "조성규",
+            "drug": "인베가 서스티나",
+            "dosage": "234mg",
+            "interval": 28,
+            "prescribed_date": "2026-01-31",
+            "next_date": "2026-02-28",
+            "memo": "",
             "type": "due"
         }
     ],
